@@ -2,3 +2,16 @@ _build
 deps
 .git
 .elixir_ls
+.env
+.env.*
+!.env.example
+*.swp
+*.swo
+*.bak
+gateway.log
+*.log
+macaroon.secret
+exec\ -l/
+google-cloud-sdk/
+.gcloud/
+node_modules
