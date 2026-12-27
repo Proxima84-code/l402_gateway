@@ -1,0 +1,28 @@
+name = "osmoza-edge-backend"
+main = "worker.ts"
+compatibility_date = "2026-10-16"
+workers_dev = true
+
+routes = [
+  { pattern = "api.osmoza-dvo.com/*", zone_name = "osmoza-dvo.com" }
+]
+
+[observability]
+enabled = true
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "a72ec5aad307494291a11b185dd20620"
+preview_id = "40dc3e31-885e-47c5-a165-1fd966dad35f"
+
+[vars]
+LN_NODE_ENDPOINT = "https://bc244362-86ab-43af-97ce-b215916fbb68.cfargotunnel.com"
+ORIGIN_SCRAPER_URL = "http://127.0.0.1:8080"
+PRICE_SATS = "30"
+
+
+
+[[d1_databases]]
+binding = "DB"
+database_name = "osmoza-payments-db"
+database_id = "710921c6-4ea8-4a22-98fd-cccf0b93e07d"

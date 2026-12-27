@@ -1,0 +1,13 @@
+{
+  "name": "l402_gateway",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "@prisma/orm-postgres": "^8.0.0-rc.28"
+  }
+}
